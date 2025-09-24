@@ -1,0 +1,37 @@
+{
+  "files": {
+    "main.css": "/static/css/main.28ae988b.chunk.css",
+    "main.js": "/static/js/main.051efcf3.chunk.js",
+    "main.js.map": "/static/js/main.051efcf3.chunk.js.map",
+    "runtime-main.js": "/static/js/runtime-main.14b3ff8f.js",
+    "runtime-main.js.map": "/static/js/runtime-main.14b3ff8f.js.map",
+    "static/css/2.0b069ce7.chunk.css": "/static/css/2.0b069ce7.chunk.css",
+    "static/js/2.666272cf.chunk.js": "/static/js/2.666272cf.chunk.js",
+    "static/js/2.666272cf.chunk.js.map": "/static/js/2.666272cf.chunk.js.map",
+    "index.html": "/index.html",
+    "precache-manifest.3b5537c824a1f50b21382c4fa81e0d0e.js": "/precache-manifest.3b5537c824a1f50b21382c4fa81e0d0e.js",
+    "service-worker.js": "/service-worker.js",
+    "static/css/2.0b069ce7.chunk.css.map": "/static/css/2.0b069ce7.chunk.css.map",
+    "static/css/main.28ae988b.chunk.css.map": "/static/css/main.28ae988b.chunk.css.map",
+    "static/js/2.666272cf.chunk.js.LICENSE.txt": "/static/js/2.666272cf.chunk.js.LICENSE.txt",
+    "static/media/back.svg": "/static/media/back.6c9efe0c.svg",
+    "static/media/common.scss": "/static/media/bg-a.c96dc3c2.jpeg",
+    "static/media/facebook.svg": "/static/media/facebook.c14da210.svg",
+    "static/media/instagram.svg": "/static/media/instagram.b0503764.svg",
+    "static/media/line-awesome.min.css": "/static/media/la-solid-900.bb49393b.ttf",
+    "static/media/linkedin.svg": "/static/media/linkedin.6c8e140e.svg",
+    "static/media/sociall.svg": "/static/media/sociall.a7f90940.svg",
+    "static/media/spinner.svg": "/static/media/spinner.a48616a8.svg",
+    "static/media/stack-interface.css": "/static/media/stack-interface.fcf839e4.svg",
+    "static/media/stafff.svg": "/static/media/stafff.1b6c180c.svg",
+    "static/media/stat.svg": "/static/media/stat.5a3d7dbb.svg",
+    "static/media/twitter.svg": "/static/media/twitter.a3c2c916.svg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.14b3ff8f.js",
+    "static/css/2.0b069ce7.chunk.css",
+    "static/js/2.666272cf.chunk.js",
+    "static/css/main.28ae988b.chunk.css",
+    "static/js/main.051efcf3.chunk.js"
+  ]
+}
